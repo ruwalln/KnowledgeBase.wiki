@@ -13,10 +13,16 @@ Prerequisites :
    - Kepler and newer do not need Device Property injection
    - Info: please check your GPU chip here [TechPowerUp Website](https://www.techpowerup.com/gpu-specs/quadro-k4000.c1841)
  * You have to load .kext [Lilu](https://github.com/acidanthera/Lilu/releases) and [WhatEverGreen](https://github.com/acidanthera/WhateverGreen/releases) Kernel Extensions.
-   - To check this please use the following shell command by open a "CommandShellWindow".
+   - To check this please use the following shell command by open a "CommandShellWindow". So make sure both are loaded in your EFI configuration.
 
 ```
-kextstat | grep -E "Lilu|WhateverGreen"
+       kextstat | grep -E "Lilu|WhateverGreen"
 ```
+  * BootArgs for NVIDIA graphics adapter and how to use this inside Opencores EFI configuration.
+    - If you get a blackscreen situation you can disable NVIDIA adapters using :
+```
+       nv_disable=1
+```
+    - Please note "nvda_drv=1" is obsolete. To use NVIDIA webdriver package use the following NVRAM variable.
 
    
