@@ -82,6 +82,7 @@ With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to man
 ```
 
   * total Sie of VRAM = 60000000
-  * Total RAM calculation -> 0000006000000000
+  * VRAM,totalsize calculation -> 0000006000000000
 
+  - for more Information please visit [HowTo NVIDIA patching](https://dortania.github.io/OpenCore-Post-Install/gpu-patching/nvidia-patching/#:~:text=Dortania%20Guides-,Switch,-theme)
    
