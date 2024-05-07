@@ -87,7 +87,7 @@ With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to man
   - for more Information please visit [HowTo NVIDIA patching](https://dortania.github.io/OpenCore-Post-Install/gpu-patching/nvidia-patching/#:~:text=Dortania%20Guides-,Switch,-theme)
    
     | NVCAP total displayed Informations |
-    | :--------------------------------: |
+    | :-------------------------------- |
     |TV mask: 0x0|
     |Head 0 mask: 0x3|
     |Head 1 mask: 0x3c|
