@@ -94,3 +94,5 @@ With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to man
     |NVCAP: (20 Bytes value)|
     |05 00 01 00 00 00 03 00 3c 00 00 00 00 00 00 0f 00 00 00 00|
  
+     - [X] Task 1
+     - [ ] Task 2
