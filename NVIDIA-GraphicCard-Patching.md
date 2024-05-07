@@ -11,4 +11,5 @@ Prerequisites :
  * You have installed a running version of macOS <= 11.+
  * Your GPU chip is either Fermi or older
    - Kepler and newer do not need Device Property injection
-   - Info: you can check this here [TechPowerUp Website](https://www.techpowerup.com/gpu-specs/quadro-k4000.c1841)
+   - Info: please check your GPU chip here [TechPowerUp Website](https://www.techpowerup.com/gpu-specs/quadro-k4000.c1841)
+ * You have to load .kext [Lilu](https://github.com/acidanthera/Lilu/releases) and [WhatEverGreen](https://github.com/acidanthera/WhateverGreen/releases)
