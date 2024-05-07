@@ -1,8 +1,5 @@
 # NVIDIA Quadro FX 4800
 
-![image](https://github.com/ruwalln/KnowledgeBase/assets/114283992/d8090fca-4a4e-4eb8-921c-8b77aaa20033)
-
-
 ## HowTo create Device Properties List for OpenCore
 
 For example NVIDIA GraphicCards has been dropped from macOS since 12.+ Monterey. A bunch of prerequisite has to be fullfilled before NV graphicards can be used. 
