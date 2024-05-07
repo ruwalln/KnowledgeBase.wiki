@@ -51,6 +51,21 @@ Prerequisites :
     | 19	|Reserved|	00|
     | 20	|Reserved|	00|
 
+  * Here's are the ready to use Device Properties for (Legacy) NVIDIA Quadro FX 4800 graphics adapter.
+
+    | Parameter Name | Type | Value |
+    | :------------: | :--: | :---: |
+    | model          | String | Quadro FX 4800 Mac|
+    | device_type    | String | NVDA,Parent|
+    | VRAM,totalsize |  Data  | 0000006000000000|
+    | rom-revision   | String | V7.01|
+    | NVCAP          |  Data  | 05000100 00000300 3c000000 0000000f 00000000|
+    | @0,compatible  | String | NVDA,NVMac|
+    | @0,device_type | String | display|
+    | @0,name        | String | NVDA,Display-A|
+    | @1,compatible  | String | NVDA,NVMac|
+    | @1,device_type | String | display|
+    | @1,name        | String | NVDA,Display-B|
 
 
 
