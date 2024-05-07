@@ -68,6 +68,20 @@ With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to man
     | @1,device_type | String | display|
     | @1,name        | String | NVDA,Display-B|
 
+  * HowTo calculate the total size of graphiccard RAM (please open a ShellCommandWindow)
 
+```
+    echo '(1024+512) * 1024 * 1024' | bc
+```
+
+  * total result = 1610612736
+
+
+```
+    echo 'obase=16; ibase=10; 1610612736' | bc
+```
+
+  * total Sie of VRAM = 60000000
+  * Total RAM calculation -> 0000006000000000
 
    
