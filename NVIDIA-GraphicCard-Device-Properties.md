@@ -6,7 +6,7 @@ For example NVIDIA GraphicCards has been dropped from macOS since 12.+ Monterey.
 
 With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to many missing properties. To work around this, we can inject properties into IOService for macOS to easily interpret. In Opencore you can easily inject "Device Properties" using OpenCore Configurator or PropperTree.
 
-Prerequisites :
+### Prerequisites :
 
  * You have installed a running version of macOS <= 11.+
  * Your GPU chip is either Fermi or older
@@ -30,7 +30,8 @@ Prerequisites :
     | :------------: | :--: | :---: |
     |   nvda_drv  | Data | 31 |
 
-
+### The usage of the NVCAP Property 
+  
   * Description of NVIDIA NVCAP Bit Positions 01-20.
 
     | Byte | Property | Description |
@@ -51,7 +52,7 @@ Prerequisites :
     | 19	|Reserved|	00|
     | 20	|Reserved|	00|
 
-  * Here's are the ready to use Device Properties for (Legacy) NVIDIA Quadro FX 4800 graphics adapter.
+  * Here's the ready to use Device Properties for (Legacy) NVIDIA Quadro FX 4800 graphics adapter.
 
     | Parameter Name | Type | Value |
     | :------------: | :--: | :---: |
