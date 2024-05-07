@@ -4,7 +4,7 @@
 
 For example NVIDIA GraphicCards has been dropped from macOS since 12.+ Monterey. A bunch of prerequisite has to be fullfilled before NV graphicards can be used. 
 
-With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to many missing properties. To work around this, we can inject properties into IOService for macOS to easily interpret. In Opencore you can easily inject "Device Properties".
+With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to many missing properties. To work around this, we can inject properties into IOService for macOS to easily interpret. In Opencore you can easily inject "Device Properties" using OpenCore Configurator or PropperTree.
 
 Prerequisites :
 
@@ -13,4 +13,10 @@ Prerequisites :
    - Kepler and newer do not need Device Property injection
    - Info: please check your GPU chip here [TechPowerUp Website](https://www.techpowerup.com/gpu-specs/quadro-k4000.c1841)
  * You have to load .kext [Lilu](https://github.com/acidanthera/Lilu/releases) and [WhatEverGreen](https://github.com/acidanthera/WhateverGreen/releases) Kernel Extensions.
-   - To check this please use the following shell command :
+   - To check this please use the following shell command by open a "CommandShellWindow".
+
+```
+kextstat | grep -E "Lilu|WhateverGreen"
+```
+
+   
