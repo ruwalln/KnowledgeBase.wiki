@@ -16,12 +16,12 @@ With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to man
    - To check this please use the following shell command by open a "CommandShellWindow". So make sure both are loaded in your EFI configuration.
 
 ```
-       kextstat | grep -E "Lilu|WhateverGreen"
+kextstat | grep -E "Lilu|WhateverGreen"
 ```
   * BootArgs for NVIDIA graphics adapter and how to use this inside Opencores EFI configuration.
     - If you get a blackscreen situation you can disable NVIDIA adapters using :
 ```
-       nv_disable=1
+nv_disable=1
 ```
     
   * Please note for NVIDIA webdriver usage nvda_drv=31 is obsolete. To use NVIDIA webdriver package please use the following NVRAM variable. You need to add NVRAM parameter to Opencore EFI config to enable the web drivers under: NVRAM/Add/7C436110-AB2A-4BBB-A880-FE41995C9F82.
@@ -71,14 +71,14 @@ With legacy Nvidia GPUs, macOS has difficulties enabling acceleration due to man
   * HowTo calculate the total size of graphiccard RAM (please open a ShellCommandWindow)
 
 ```
-    echo '(1024+512) * 1024 * 1024' | bc
+echo '(1024+512) * 1024 * 1024' | bc
 ```
 
   * total result = 1610612736
 
 
 ```
-    echo 'obase=16; ibase=10; 1610612736' | bc
+echo 'obase=16; ibase=10; 1610612736' | bc
 ```
 
   * total Size of VRAM = 60000000
