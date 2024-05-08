@@ -1,8 +1,6 @@
 # KnowledgeBase Wiki
 
-<details>
-
-<summary> NVIDIA GraphicCard patching (HowTo)</summary>
+NVIDIA GraphicCard patching (HowTo)
 
 ```
 
@@ -10,5 +8,3 @@ Examples how NVIDIA graphic card patching works and which requirements exists us
 
 ```
 
-
-</details>
